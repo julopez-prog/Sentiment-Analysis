@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+_paper_extract.txt
+_inspect_out.txt
+_extract_paper.py
+_inspect_data.py
+outputs/
+data/processed/
+*.pt
+*.bin
+models/
+.cache/
