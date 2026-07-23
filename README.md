@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pax Silica · Ponente Sentiment Analysis
 
 Workspace for converting Pax Silica webscraped Excel/CSV corpora and running the **Ponente** pre-session / session-design sentiment stack described in:
@@ -59,3 +60,7 @@ Outputs land in `outputs/tiktok/` and `outputs/news/`:
 ```bash
 streamlit run app_streamlit.py
 ```
+=======
+# Sentiment-Analysis
+Ponente-based model used in Pax Slica samples
+>>>>>>> 58b8a52195618c2a82dcf279ab4519753d921729
